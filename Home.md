@@ -1,4 +1,4 @@
-# Say Something
+# Simple Action Interface
 Elizabeth Moore, Sarah Elliott, Justin Huang, Sonya Alexandrova and Maya Cakmak , University of Washington
 
 ### Connect to the Web Server and Go to the Simple Action Interface Tab
